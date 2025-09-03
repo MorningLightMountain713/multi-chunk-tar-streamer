@@ -1,0 +1,614 @@
+2025-09-03 13:24:26.135 [INFO    ] PID:2592104 memory_monitor - __init__:100 - MemoryMonitor initialized: max=3.9GB, effective=3.7GB
+2025-09-03 13:24:26.353 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_0', usage: 0.0MB -> 128.0MB
+2025-09-03 13:24:26.353 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 128.0MB (3.2%)
+2025-09-03 13:24:26.353 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_0', usage: 128.0MB -> 256.0MB
+2025-09-03 13:24:26.354 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 256.0MB (6.4%)
+2025-09-03 13:24:26.354 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_0', usage: 256.0MB -> 384.0MB
+2025-09-03 13:24:26.354 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 384.0MB (9.6%)
+2025-09-03 13:24:30.524 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_0', usage: 384.0MB -> 512.0MB
+2025-09-03 13:24:30.524 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 512.0MB (12.8%)
+2025-09-03 13:24:30.610 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_0', usage: 512.0MB -> 640.0MB
+2025-09-03 13:24:30.610 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 640.0MB (16.0%)
+2025-09-03 13:24:33.871 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_0', usage: 640.0MB -> 768.0MB
+2025-09-03 13:24:33.871 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 768.0MB (19.2%)
+2025-09-03 13:24:34.594 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_0', usage: 768.0MB -> 896.0MB
+2025-09-03 13:24:34.594 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 896.0MB (22.4%)
+2025-09-03 13:24:37.503 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_0', usage: 896.0MB -> 1024.0MB
+2025-09-03 13:24:37.503 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1024.0MB (25.6%)
+2025-09-03 13:24:40.075 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_1', usage: 1024.0MB -> 1152.0MB
+2025-09-03 13:24:40.075 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1152.0MB (28.8%)
+2025-09-03 13:24:40.075 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_1', usage: 1152.0MB -> 1280.0MB
+2025-09-03 13:24:40.076 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1280.0MB (32.0%)
+2025-09-03 13:24:40.076 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_1', usage: 1280.0MB -> 1408.0MB
+2025-09-03 13:24:40.076 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:24:46.070 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_1', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:24:46.070 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:24:47.326 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_1', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:24:47.326 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:24:50.323 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_1', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:24:50.324 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:24:51.411 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_1', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:24:51.411 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:24:54.742 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_1', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:24:54.742 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:24:57.798 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_2', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:24:57.798 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:24:57.798 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_2', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:24:57.798 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:24:57.798 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_2', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:24:57.799 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:25:04.609 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_2', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:25:04.609 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:25:04.747 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_2', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:25:04.747 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:25:05.350 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:25:05.350 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:25:08.929 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_2', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:25:08.929 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:25:09.072 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_2', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:25:09.072 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:25:12.637 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_2', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:25:12.638 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:25:16.621 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_3', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:25:16.621 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:25:16.621 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_3', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:25:16.621 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:25:16.622 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_3', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:25:16.622 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:25:23.345 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_3', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:25:23.345 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:25:23.621 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_3', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:25:23.621 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:25:23.722 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:25:23.722 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:25:26.904 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_3', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:25:26.904 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:25:27.229 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_3', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:25:27.229 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:25:30.645 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_3', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:25:30.646 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:25:33.313 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_4', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:25:33.313 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:25:33.314 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_4', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:25:33.314 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:25:33.314 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_4', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:25:33.314 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:25:39.932 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_4', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:25:39.932 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:25:40.034 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_4', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:25:40.035 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:25:40.083 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:25:40.083 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:25:43.702 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_4', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:25:43.702 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:25:44.032 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_4', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:25:44.032 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:25:47.782 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_4', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:25:47.783 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:25:52.859 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_5', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:25:52.859 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:25:52.860 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_5', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:25:52.860 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:25:52.860 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_5', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:25:52.860 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:25:59.193 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_5', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:25:59.194 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:25:59.351 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_5', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:25:59.351 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:25:59.395 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:25:59.395 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:26:02.668 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_5', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:26:02.668 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:26:03.508 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_5', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:26:03.509 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:26:06.292 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_5', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:26:06.292 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:26:11.798 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_6', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:26:11.798 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:26:11.798 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_6', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:26:11.798 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:26:11.798 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_6', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:26:11.798 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:26:18.323 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_6', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:26:18.323 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:26:18.470 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_6', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:26:18.471 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:26:18.878 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:26:18.882 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:26:22.112 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_6', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:26:22.112 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:26:22.218 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_6', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:26:22.218 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:26:25.629 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_6', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:26:25.630 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:26:31.238 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_7', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:26:31.238 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:26:31.238 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_7', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:26:31.238 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:26:31.238 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_7', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:26:31.238 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:26:37.651 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_7', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:26:37.651 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:26:38.070 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_7', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:26:38.070 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:26:38.236 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:26:38.237 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:26:41.765 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_7', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:26:41.769 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:26:42.172 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_7', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:26:42.172 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:26:46.076 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_7', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:26:46.076 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:26:50.346 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_8', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:26:50.347 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:26:50.347 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_8', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:26:50.347 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:26:50.347 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_8', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:26:50.347 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:26:56.645 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_8', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:26:56.645 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:26:57.338 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2560.0MB -> 1536.0MB
+2025-09-03 13:26:57.338 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:26:57.684 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_8', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:26:57.684 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:27:00.353 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_8', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:27:00.353 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:27:01.450 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_8', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:27:01.451 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:27:04.249 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_8', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:27:04.250 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:27:09.037 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_9', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:27:09.037 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:27:09.038 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_9', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:27:09.038 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:27:09.038 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_9', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:27:09.038 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:27:15.619 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_9', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:27:15.619 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:27:16.015 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2560.0MB -> 1536.0MB
+2025-09-03 13:27:16.015 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:27:16.554 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_9', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:27:16.554 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:27:19.421 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_9', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:27:19.421 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:27:19.862 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_9', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:27:19.862 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:27:23.324 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_9', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:27:23.324 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:27:27.374 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_10', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:27:27.374 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:27:27.374 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_10', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:27:27.374 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:27:27.374 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_10', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:27:27.375 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:27:33.760 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_10', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:27:33.760 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:27:33.869 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2560.0MB -> 1536.0MB
+2025-09-03 13:27:33.869 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:27:34.226 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_10', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:27:34.226 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:27:37.654 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_10', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:27:37.654 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:27:37.756 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_10', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:27:37.756 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:27:41.177 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_10', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:27:41.178 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:27:46.579 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_11', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:27:46.579 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:27:46.580 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_11', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:27:46.582 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:27:46.582 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_11', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:27:46.582 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:27:53.246 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_11', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:27:53.247 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:27:53.355 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_11', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:27:53.355 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:27:53.466 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:27:53.466 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:27:56.752 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_11', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:27:56.752 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:27:57.675 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_11', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:27:57.675 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:28:00.355 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_11', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:28:00.355 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:28:06.617 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_12', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:28:06.617 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:28:06.618 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_12', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:28:06.618 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:28:06.618 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_12', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:28:06.618 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:28:12.820 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_12', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:28:12.820 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:28:13.202 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2560.0MB -> 1536.0MB
+2025-09-03 13:28:13.202 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:28:14.305 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_12', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:28:14.307 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:28:16.464 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_12', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:28:16.464 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:28:17.550 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_12', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:28:17.551 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:28:20.154 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_12', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:28:20.154 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:28:26.363 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_13', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:28:26.363 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:28:26.363 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_13', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:28:26.363 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:28:26.364 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_13', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:28:26.364 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:28:32.599 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_13', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:28:32.599 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:28:32.760 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2560.0MB -> 1536.0MB
+2025-09-03 13:28:32.761 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:28:33.323 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_13', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:28:33.332 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:28:36.667 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_13', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:28:36.667 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:28:37.368 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_13', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:28:37.369 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:28:40.010 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_13', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:28:40.010 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:28:45.043 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_14', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:28:45.043 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:28:45.043 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_14', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:28:45.044 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:28:45.044 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_14', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:28:45.044 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:28:51.599 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_14', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:28:51.599 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:28:51.608 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2560.0MB -> 1536.0MB
+2025-09-03 13:28:51.608 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:28:52.168 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_14', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:28:52.168 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:28:55.303 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_14', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:28:55.303 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:28:55.965 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_14', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:28:55.965 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:28:58.687 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_14', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:28:58.687 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:29:04.243 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_15', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:29:04.243 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:29:04.243 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_15', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:29:04.243 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:29:04.243 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_15', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:29:04.244 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:29:10.677 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:29:10.677 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:29:10.972 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_15', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:29:10.972 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:29:11.312 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_15', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:29:11.313 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:29:14.863 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_15', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:29:14.863 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:29:15.129 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_15', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:29:15.129 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:29:18.563 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_15', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:29:18.563 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:29:23.373 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_16', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:29:23.373 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:29:23.374 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_16', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:29:23.374 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:29:23.374 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_16', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:29:23.374 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:29:29.687 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:29:29.688 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:29:29.809 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_16', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:29:29.818 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:29:29.930 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_16', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:29:29.930 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:29:33.655 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_16', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:29:33.655 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:29:33.744 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_16', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:29:33.744 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:29:37.184 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_16', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:29:37.184 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:29:43.063 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_17', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:29:43.063 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:29:43.064 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_17', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:29:43.064 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:29:43.064 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_17', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:29:43.064 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:29:49.511 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_17', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:29:49.512 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:29:49.858 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_17', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:29:49.858 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:29:50.255 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:29:50.256 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:29:52.773 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_17', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:29:52.773 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:29:54.255 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_17', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:29:54.256 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:29:56.224 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_17', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:29:56.225 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:30:01.910 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_18', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:30:01.910 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:30:01.910 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_18', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:30:01.910 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:30:01.910 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_18', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:30:01.910 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:30:08.173 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_18', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:30:08.174 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:30:08.938 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_18', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:30:08.939 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:30:09.482 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:30:09.482 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:30:12.112 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_18', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:30:12.112 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:30:12.783 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_18', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:30:12.783 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:30:15.906 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_18', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:30:15.906 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:30:21.359 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_19', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:30:21.359 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:30:21.359 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_19', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:30:21.360 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:30:21.360 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_19', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:30:21.360 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:30:28.507 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_19', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:30:28.507 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:30:28.596 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_19', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:30:28.597 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:30:28.789 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:30:28.789 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:30:32.218 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_19', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:30:32.218 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:30:32.572 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_19', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:30:32.572 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:30:35.845 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_19', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:30:35.845 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:30:40.812 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_20', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:30:40.812 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:30:40.812 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_20', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:30:40.812 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:30:40.812 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_20', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:30:40.812 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:30:46.983 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:30:46.984 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:30:47.564 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_20', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:30:47.564 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:30:48.426 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_20', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:30:48.426 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:30:51.284 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_20', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:30:51.284 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:30:52.414 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_20', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:30:52.414 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:30:54.803 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_20', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:30:54.804 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:30:59.905 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_21', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:30:59.905 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:30:59.906 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_21', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:30:59.906 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:30:59.906 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_21', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:30:59.906 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:31:06.201 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_21', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:31:06.202 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:31:06.208 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2560.0MB -> 1536.0MB
+2025-09-03 13:31:06.208 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:31:06.826 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_21', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:31:06.827 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:31:10.877 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_21', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:31:10.877 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:31:11.576 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_21', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:31:11.576 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:31:15.132 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_21', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:31:15.132 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:31:19.105 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_22', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:31:19.105 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:31:19.105 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_22', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:31:19.105 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:31:19.105 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_22', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:31:19.106 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:31:25.945 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:31:25.945 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:31:26.701 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_22', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:31:26.702 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:31:26.796 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_22', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:31:26.797 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:31:30.459 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_22', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:31:30.459 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:31:30.685 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_22', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:31:30.685 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:31:34.308 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_22', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:31:34.309 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:31:39.288 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_23', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:31:39.288 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:31:39.288 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_23', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:31:39.289 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:31:39.289 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_23', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:31:39.289 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:31:45.582 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:31:45.582 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:31:45.829 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_23', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:31:45.829 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:31:46.265 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_23', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:31:46.265 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:31:49.426 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_23', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:31:49.426 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:31:49.984 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_23', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:31:49.984 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:31:52.961 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_23', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:31:52.961 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:31:58.815 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_24', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:31:58.815 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:31:58.816 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_24', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:31:58.816 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:31:58.816 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_24', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:31:58.816 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:32:05.191 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:32:05.191 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:32:05.998 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_24', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:32:05.999 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:32:06.104 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_24', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:32:06.104 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:32:09.452 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_24', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:32:09.452 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:32:09.922 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_24', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:32:09.922 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:32:13.427 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_24', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:32:13.427 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:32:18.642 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_25', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:32:18.642 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:32:18.643 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_25', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:32:18.643 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:32:18.643 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_25', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:32:18.643 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:32:25.706 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:32:25.707 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:32:25.933 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_25', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:32:25.933 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:32:26.037 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_25', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:32:26.037 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:32:29.352 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_25', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:32:29.352 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:32:29.869 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_25', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:32:29.869 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:32:32.753 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_25', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:32:32.753 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:32:38.078 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_26', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:32:38.078 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:32:38.078 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_26', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:32:38.078 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:32:38.078 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_26', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:32:38.078 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:32:45.335 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:32:45.335 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:32:46.035 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_26', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:32:46.035 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:32:46.149 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_26', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:32:46.149 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:32:49.268 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_26', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:32:49.268 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:32:50.870 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_26', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:32:50.870 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:32:52.675 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_26', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:32:52.675 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:32:58.458 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_27', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:32:58.458 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:32:58.458 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_27', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:32:58.458 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:32:58.459 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_27', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:32:58.459 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:33:06.370 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_27', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:33:06.370 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:33:06.699 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2560.0MB -> 1536.0MB
+2025-09-03 13:33:06.699 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:33:07.061 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_27', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:33:07.061 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:33:09.997 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_27', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:33:09.997 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:33:11.448 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_27', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:33:11.448 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:33:13.785 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_27', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:33:13.785 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:33:19.723 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_28', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:33:19.723 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:33:19.724 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_28', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:33:19.724 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:33:19.724 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_28', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:33:19.724 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:33:27.825 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:33:27.825 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:33:28.222 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_28', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:33:28.223 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:33:28.631 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_28', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:33:28.631 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:33:32.098 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_28', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:33:32.099 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:33:32.576 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_28', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:33:32.576 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:33:35.733 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_28', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:33:35.734 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:33:40.883 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_29', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:33:40.883 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:33:40.883 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_29', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:33:40.884 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:33:40.884 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_29', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:33:40.884 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:33:49.221 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:33:49.222 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:33:50.452 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_29', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:33:50.452 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:33:50.946 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_29', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:33:50.946 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:33:54.059 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_29', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:33:54.059 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:33:54.550 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_29', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:33:54.550 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:33:57.909 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_29', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:33:57.909 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:34:01.942 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_30', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:34:01.943 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:34:01.943 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_30', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:34:01.943 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:34:01.944 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_30', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:34:01.944 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:34:09.687 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2432.0MB -> 1408.0MB
+2025-09-03 13:34:09.687 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1408.0MB (35.2%)
+2025-09-03 13:34:09.895 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_30', usage: 1408.0MB -> 1536.0MB
+2025-09-03 13:34:09.895 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1536.0MB (38.4%)
+2025-09-03 13:34:09.995 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_30', usage: 1536.0MB -> 1664.0MB
+2025-09-03 13:34:09.995 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:34:13.705 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_30', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:34:13.705 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:34:13.816 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_30', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:34:13.817 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:34:17.620 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_30', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:34:17.620 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:34:22.724 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_31', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:34:22.724 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:34:22.725 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_31', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:34:22.725 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:34:22.725 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_31', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:34:22.725 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:34:30.509 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_31', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:34:30.510 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:34:31.415 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_31', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:34:31.415 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:34:31.616 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:34:31.616 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:34:33.787 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_31', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:34:33.787 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:34:35.289 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_31', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:34:35.289 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:34:37.707 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_31', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:34:37.707 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:34:44.691 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_32', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:34:44.691 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:34:44.691 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_32', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:34:44.691 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:34:44.691 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_32', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:34:44.692 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:34:51.554 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_32', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:34:51.554 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:34:51.888 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_32', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:34:51.888 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:34:52.127 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:34:52.128 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:34:55.642 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_32', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:34:55.642 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:34:55.845 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_32', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:34:55.845 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:34:59.384 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_32', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:34:59.384 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:35:04.353 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_33', usage: 2048.0MB -> 2176.0MB
+2025-09-03 13:35:04.353 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2176.0MB (54.4%)
+2025-09-03 13:35:04.353 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_33', usage: 2176.0MB -> 2304.0MB
+2025-09-03 13:35:04.353 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2304.0MB (57.6%)
+2025-09-03 13:35:04.353 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_33', usage: 2304.0MB -> 2432.0MB
+2025-09-03 13:35:04.353 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2432.0MB (60.8%)
+2025-09-03 13:35:12.057 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_33', usage: 2432.0MB -> 2560.0MB
+2025-09-03 13:35:12.057 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2560.0MB (64.0%)
+2025-09-03 13:35:12.553 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_33', usage: 2560.0MB -> 2688.0MB
+2025-09-03 13:35:12.553 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2688.0MB (67.2%)
+2025-09-03 13:35:12.921 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2688.0MB -> 1664.0MB
+2025-09-03 13:35:12.921 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1664.0MB (41.6%)
+2025-09-03 13:35:15.917 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_33', usage: 1664.0MB -> 1792.0MB
+2025-09-03 13:35:15.917 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1792.0MB (44.8%)
+2025-09-03 13:35:18.786 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_33', usage: 1792.0MB -> 1920.0MB
+2025-09-03 13:35:18.786 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 1920.0MB (48.0%)
+2025-09-03 13:35:21.458 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 128.0MB for 'download_33', usage: 1920.0MB -> 2048.0MB
+2025-09-03 13:35:21.458 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 128.0MB, Total: 2048.0MB (51.2%)
+2025-09-03 13:35:24.438 [INFO    ] PID:2592104 memory_monitor - track_allocation:139 - ALLOCATION: 73.9MB for 'download_34', usage: 2048.0MB -> 2121.9MB
+2025-09-03 13:35:24.438 [DEBUG   ] PID:2592104 memory_monitor - track_allocation:154 - Memory allocated: 73.9MB, Total: 2121.9MB (53.0%)
+2025-09-03 13:35:43.544 [INFO    ] PID:2592104 memory_monitor - release_allocation:179 - MEMORY_RELEASE: Released 1024.0MB for part_processing. Usage: 2121.9MB -> 1097.9MB
+2025-09-03 13:35:43.544 [DEBUG   ] PID:2592104 memory_monitor - release_allocation:188 - Memory released: 1024.0MB, Total: 1097.9MB (27.4%)
+2025-09-03 13:36:39.266 [DEBUG   ] PID:2592104 memory_monitor - cleanup:391 - MemoryMonitor resources cleaned up

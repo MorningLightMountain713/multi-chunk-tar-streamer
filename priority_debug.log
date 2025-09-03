@@ -1,0 +1,248 @@
+DEBUG: start_download called with https://5.39.57.50/api/bootstraps
+DEBUG: HTTP request succeeded, got data: <class 'dict'>
+DEBUG: Bootstrap data keys: ['1756351996']
+DEBUG: About to parse bootstrap info with 3 keys: ['block_height', 'bootstrap', 'bootstrap_parts']
+DEBUG: Successfully parsed bootstrap data, got 9 files
+DEBUG: Bootstrap parsed successfully - 9 parts
+DEBUG: Initializing assembly queue with 9 chunks
+DEBUG: Assembly queue initialized
+DEBUG: About to set up download pipeline
+DEBUG: _setup_download_pipeline called with https://5.39.57.50
+DEBUG: Checking backpressure coordinator
+DEBUG: Starting backpressure coordinator
+DEBUG: Backpressure coordinator started
+DEBUG: Configuring priority system
+DEBUG: Starting priority system
+DEBUG: Priority system configured and started
+DEBUG: Checking download manager
+DEBUG: Starting download manager
+DEBUG: Download manager started
+DEBUG: Got 9 chunk metadata entries
+DEBUG: Processing chunk 0: bootstraps/1756351996/parts/flux_bootstrap_1756351996_0.part (size: 4294967296, first: True)
+DEBUG: Download URL: https://5.39.57.50/bootstraps/1756351996/parts/flux_bootstrap_1756351996_0.part
+DEBUG: Submitting first chunk 0 to priority system
+DEBUG: Successfully submitted first chunk priority_chunk_0
+DEBUG: Processing chunk 1: bootstraps/1756351996/parts/flux_bootstrap_1756351996_1.part (size: 4294967296, first: False)
+DEBUG: Download URL: https://5.39.57.50/bootstraps/1756351996/parts/flux_bootstrap_1756351996_1.part
+DEBUG: Splitting regular chunk 1 using range headers
+DEBUG: Initial split chunk 1 into 30 ranges
+DEBUG: After memory optimization: 30 ranges
+DEBUG: Submitting initial range 0/5 for chunk 1: 143165577 bytes
+DEBUG: Successfully submitted range 0 for chunk 1: download_1_1
+DEBUG: Submitting initial range 1/5 for chunk 1: 143165577 bytes
+DEBUG: Successfully submitted range 1 for chunk 1: download_2_1
+DEBUG: Submitting initial range 2/5 for chunk 1: 143165577 bytes
+DEBUG: Successfully submitted range 2 for chunk 1: download_3_1
+DEBUG: Submitting initial range 3/5 for chunk 1: 143165577 bytes
+DEBUG: Successfully submitted range 3 for chunk 1: download_4_1
+DEBUG: Submitting initial range 4/5 for chunk 1: 143165577 bytes
+DEBUG: Successfully submitted range 4 for chunk 1: download_5_1
+DEBUG: Processing chunk 2: bootstraps/1756351996/parts/flux_bootstrap_1756351996_2.part (size: 4294967296, first: False)
+DEBUG: Download URL: https://5.39.57.50/bootstraps/1756351996/parts/flux_bootstrap_1756351996_2.part
+DEBUG: Splitting regular chunk 2 using range headers
+DEBUG: Initial split chunk 2 into 30 ranges
+DEBUG: After memory optimization: 30 ranges
+DEBUG: Submitting initial range 0/5 for chunk 2: 143165577 bytes
+DEBUG: Successfully submitted range 0 for chunk 2: download_6_2
+DEBUG: Submitting initial range 1/5 for chunk 2: 143165577 bytes
+DEBUG: Successfully submitted range 1 for chunk 2: download_7_2
+DEBUG: Submitting initial range 2/5 for chunk 2: 143165577 bytes
+DEBUG: Successfully submitted range 2 for chunk 2: download_8_2
+DEBUG: Submitting initial range 3/5 for chunk 2: 143165577 bytes
+DEBUG: Successfully submitted range 3 for chunk 2: download_9_2
+DEBUG: Submitting initial range 4/5 for chunk 2: 143165577 bytes
+DEBUG: Successfully submitted range 4 for chunk 2: download_10_2
+DEBUG: Processing chunk 3: bootstraps/1756351996/parts/flux_bootstrap_1756351996_3.part (size: 4294967296, first: False)
+DEBUG: Download URL: https://5.39.57.50/bootstraps/1756351996/parts/flux_bootstrap_1756351996_3.part
+DEBUG: Splitting regular chunk 3 using range headers
+DEBUG: Initial split chunk 3 into 30 ranges
+DEBUG: After memory optimization: 30 ranges
+DEBUG: Submitting initial range 0/5 for chunk 3: 143165577 bytes
+DEBUG: Successfully submitted range 0 for chunk 3: download_11_3
+DEBUG: Submitting initial range 1/5 for chunk 3: 143165577 bytes
+DEBUG: Successfully submitted range 1 for chunk 3: download_12_3
+DEBUG: Submitting initial range 2/5 for chunk 3: 143165577 bytes
+DEBUG: Successfully submitted range 2 for chunk 3: download_13_3
+DEBUG: Submitting initial range 3/5 for chunk 3: 143165577 bytes
+DEBUG: Successfully submitted range 3 for chunk 3: download_14_3
+DEBUG: Submitting initial range 4/5 for chunk 3: 143165577 bytes
+DEBUG: Successfully submitted range 4 for chunk 3: download_15_3
+DEBUG: Processing chunk 4: bootstraps/1756351996/parts/flux_bootstrap_1756351996_4.part (size: 4294967296, first: False)
+DEBUG: Download URL: https://5.39.57.50/bootstraps/1756351996/parts/flux_bootstrap_1756351996_4.part
+DEBUG: Splitting regular chunk 4 using range headers
+DEBUG: Initial split chunk 4 into 30 ranges
+DEBUG: After memory optimization: 30 ranges
+DEBUG: Submitting initial range 0/5 for chunk 4: 143165577 bytes
+DEBUG: Successfully submitted range 0 for chunk 4: download_16_4
+DEBUG: Submitting initial range 1/5 for chunk 4: 143165577 bytes
+DEBUG: Successfully submitted range 1 for chunk 4: download_17_4
+DEBUG: Submitting initial range 2/5 for chunk 4: 143165577 bytes
+DEBUG: Successfully submitted range 2 for chunk 4: download_18_4
+DEBUG: Submitting initial range 3/5 for chunk 4: 143165577 bytes
+DEBUG: Successfully submitted range 3 for chunk 4: download_19_4
+DEBUG: Submitting initial range 4/5 for chunk 4: 143165577 bytes
+DEBUG: Successfully submitted range 4 for chunk 4: download_20_4
+DEBUG: Processing chunk 5: bootstraps/1756351996/parts/flux_bootstrap_1756351996_5.part (size: 4294967296, first: False)
+DEBUG: Download URL: https://5.39.57.50/bootstraps/1756351996/parts/flux_bootstrap_1756351996_5.part
+DEBUG: Splitting regular chunk 5 using range headers
+DEBUG: Initial split chunk 5 into 30 ranges
+DEBUG: After memory optimization: 30 ranges
+DEBUG: Submitting initial range 0/5 for chunk 5: 143165577 bytes
+DEBUG: Successfully submitted range 0 for chunk 5: download_21_5
+DEBUG: Submitting initial range 1/5 for chunk 5: 143165577 bytes
+DEBUG: Successfully submitted range 1 for chunk 5: download_22_5
+DEBUG: Submitting initial range 2/5 for chunk 5: 143165577 bytes
+DEBUG: Successfully submitted range 2 for chunk 5: download_23_5
+DEBUG: Submitting initial range 3/5 for chunk 5: 143165577 bytes
+DEBUG: Successfully submitted range 3 for chunk 5: download_24_5
+DEBUG: Submitting initial range 4/5 for chunk 5: 143165577 bytes
+DEBUG: Successfully submitted range 4 for chunk 5: download_25_5
+DEBUG: Processing chunk 6: bootstraps/1756351996/parts/flux_bootstrap_1756351996_6.part (size: 4294967296, first: False)
+DEBUG: Download URL: https://5.39.57.50/bootstraps/1756351996/parts/flux_bootstrap_1756351996_6.part
+DEBUG: Splitting regular chunk 6 using range headers
+DEBUG: Initial split chunk 6 into 30 ranges
+DEBUG: After memory optimization: 30 ranges
+DEBUG: Submitting initial range 0/5 for chunk 6: 143165577 bytes
+DEBUG: Successfully submitted range 0 for chunk 6: download_26_6
+DEBUG: Submitting initial range 1/5 for chunk 6: 143165577 bytes
+DEBUG: Successfully submitted range 1 for chunk 6: download_27_6
+DEBUG: Submitting initial range 2/5 for chunk 6: 143165577 bytes
+DEBUG: Successfully submitted range 2 for chunk 6: download_28_6
+DEBUG: Submitting initial range 3/5 for chunk 6: 143165577 bytes
+DEBUG: Successfully submitted range 3 for chunk 6: download_29_6
+DEBUG: Submitting initial range 4/5 for chunk 6: 143165577 bytes
+DEBUG: Successfully submitted range 4 for chunk 6: download_30_6
+DEBUG: Processing chunk 7: bootstraps/1756351996/parts/flux_bootstrap_1756351996_7.part (size: 4294967296, first: False)
+DEBUG: Download URL: https://5.39.57.50/bootstraps/1756351996/parts/flux_bootstrap_1756351996_7.part
+DEBUG: Splitting regular chunk 7 using range headers
+DEBUG: Initial split chunk 7 into 30 ranges
+DEBUG: After memory optimization: 30 ranges
+DEBUG: Submitting initial range 0/5 for chunk 7: 143165577 bytes
+DEBUG: Successfully submitted range 0 for chunk 7: download_31_7
+DEBUG: Submitting initial range 1/5 for chunk 7: 143165577 bytes
+DEBUG: Successfully submitted range 1 for chunk 7: download_32_7
+DEBUG: Submitting initial range 2/5 for chunk 7: 143165577 bytes
+DEBUG: Successfully submitted range 2 for chunk 7: download_33_7
+DEBUG: Submitting initial range 3/5 for chunk 7: 143165577 bytes
+DEBUG: Successfully submitted range 3 for chunk 7: download_34_7
+DEBUG: Submitting initial range 4/5 for chunk 7: 143165577 bytes
+DEBUG: Successfully submitted range 4 for chunk 7: download_35_7
+DEBUG: Processing chunk 8: bootstraps/1756351996/parts/flux_bootstrap_1756351996_8.part (size: 2142306740, first: False)
+DEBUG: Download URL: https://5.39.57.50/bootstraps/1756351996/parts/flux_bootstrap_1756351996_8.part
+DEBUG: Splitting regular chunk 8 using range headers
+DEBUG: Initial split chunk 8 into 21 ranges
+DEBUG: After memory optimization: 21 ranges
+DEBUG: Submitting initial range 0/5 for chunk 8: 102014607 bytes
+DEBUG: Successfully submitted range 0 for chunk 8: download_36_8
+DEBUG: Submitting initial range 1/5 for chunk 8: 102014607 bytes
+DEBUG: Successfully submitted range 1 for chunk 8: download_37_8
+DEBUG: Submitting initial range 2/5 for chunk 8: 102014607 bytes
+DEBUG: Successfully submitted range 2 for chunk 8: download_38_8
+DEBUG: Submitting initial range 3/5 for chunk 8: 102014607 bytes
+DEBUG: Successfully submitted range 3 for chunk 8: download_39_8
+DEBUG: Submitting initial range 4/5 for chunk 8: 102014607 bytes
+DEBUG: Successfully submitted range 4 for chunk 8: download_40_8
+DEBUG: Successfully processed all 9 chunks
+DEBUG: Download pipeline setup completed
+DEBUG: 40 download requests submitted
+DEBUG: start_download returning True
+DEBUG: About to wait for download and tar tasks
+DEBUG: _process_downloads started
+DEBUG: Expecting 239 total ranges to process
+DEBUG: Loop iteration - processed: 0, target: 239, shutdown: False
+DEBUG: Waiting for download result 0/239
+DEBUG: Calling process_priority_downloads with https://5.39.57.50
+DEBUG: Priority system has 1 active requests
+DEBUG: Currently downloading 0 pieces, limit is 2
+DEBUG: Piece bootstraps_1756351996_parts_flux_bootstrap_1756351996_0.part_piece_0 - status: PENDING, available: True, priority: 10
+DEBUG: Piece bootstraps_1756351996_parts_flux_bootstrap_1756351996_0.part_piece_1 - status: PENDING, available: True, priority: 10
+DEBUG: Piece bootstraps_1756351996_parts_flux_bootstrap_1756351996_0.part_piece_2 - status: PENDING, available: True, priority: 10
+DEBUG: Piece bootstraps_1756351996_parts_flux_bootstrap_1756351996_0.part_piece_3 - status: PENDING, available: True, priority: 10
+DEBUG: Piece bootstraps_1756351996_parts_flux_bootstrap_1756351996_0.part_piece_4 - status: PENDING, available: True, priority: 10
+DEBUG: Piece bootstraps_1756351996_parts_flux_bootstrap_1756351996_0.part_piece_5 - status: PENDING, available: True, priority: 10
+DEBUG: Piece bootstraps_1756351996_parts_flux_bootstrap_1756351996_0.part_piece_6 - status: PENDING, available: True, priority: 10
+DEBUG: Piece bootstraps_1756351996_parts_flux_bootstrap_1756351996_0.part_piece_7 - status: PENDING, available: True, priority: 10
+DEBUG: Found 8/8 available pieces
+DEBUG: process_chunks_to_tar starting for chain
+DEBUG: Tar task - assembly queue configured successfully
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 0
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 1
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 2
+DEBUG: Priority download successful for piece bootstraps_1756351996_parts_flux_bootstrap_1756351996_0.part_piece_0, data_len: 1045005
+DEBUG: Sub-piece completed: bootstraps_1756351996_parts_flux_bootstrap_1756351996_0.part_piece_0, size=1045005
+DEBUG: process_priority_downloads returned: True
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 3
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 4
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 5
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 6
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 7
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 8
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 9
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 10
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 11
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 12
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 13
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 14
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 15
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 16
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 17
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 18
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 19
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 20
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 21
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 22
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 23
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 24
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 25
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 26
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 27
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 28
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 29
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 30
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 31
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 32
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 33
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 34
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 35
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 36
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 37
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 38
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 39
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 40
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 41
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 42
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 43
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 44
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 45
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 46
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 47
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 48
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 49
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 50
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 51
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 52
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 53
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 54
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 55
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 56
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 57
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 58
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 59
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 60
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 61
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 62
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 63
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 64
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 65
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 66
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 67
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 68
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 69
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 70
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 71
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 72
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 73
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 74
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 75
+DEBUG: Tar task - batch_processed: 0, consecutive_no_progress: 76/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 2 leaked semaphore objects to clean up at shutdown: {'/mp-58thsckl', '/mp-8yrexj72'}
+  warnings.warn(
