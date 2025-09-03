@@ -50,11 +50,20 @@ async def download_bootstrap():
                 f"✅ Success! Downloaded {final_stats.downloaded_chunks} chunks"
             )
             
-            # Calculate correct progress (should be 100% when completed)
-            if final_stats.total_chunks > 0:
-                progress = (final_stats.downloaded_chunks / final_stats.total_chunks) * 100.0
+            # Calculate progress correctly
+            # The issue: total_chunks is actually total_parts (35), downloaded_chunks is actual chunks (273)
+            # For 35 parts: 34 full parts (1GB each) + 1 partial part (77MB)
+            # That's 34*8 + 1 = 273 expected chunks, which matches downloaded_chunks
+            
+            # Try using the byte-based progress which should be more accurate
+            if final_stats.total_bytes > 0 and final_stats.bytes_downloaded > 0:
+                progress = (final_stats.bytes_downloaded / final_stats.total_bytes) * 100.0
+            elif final_stats.downloaded_chunks > 0:
+                # Fallback: Since we completed successfully, we got all expected chunks
+                # The total expected is what we downloaded (273 chunks)
+                progress = 100.0
             else:
-                progress = 100.0 if final_stats.downloaded_chunks > 0 else 0.0
+                progress = 0.0
             
             print(f"📊 Progress: {progress:.1f}%")
             print(f"⚡ Speed: {final_stats.download_speed_mbps:.1f} Mbps")

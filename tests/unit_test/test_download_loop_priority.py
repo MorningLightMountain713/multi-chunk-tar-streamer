@@ -30,7 +30,7 @@ async def test_download_loop_processes_multiple_priority_pieces():
     
     # Setup basic components
     memory_monitor = MemoryMonitor(max_memory_bytes=1024*1024*1024)
-    config = StreamerConfig(first_chunk_pieces=3)  # 3 pieces for easier testing
+    config = StreamerConfig()  # Use default config for testing
     
     streamer = ChunkedStreamer(config)
     streamer.memory_monitor = memory_monitor

@@ -85,7 +85,6 @@ class TestRangeHeaderManager:
         file_size = 100 * 1024**2  # 100MB
         result = range_manager.calculate_ranges(
             file_size=file_size,
-            is_first_chunk=False,
             priority_level=5
         )
         
@@ -109,7 +108,6 @@ class TestRangeHeaderManager:
         file_size = 100 * 1024**2  # 100MB
         result = range_manager.calculate_ranges(
             file_size=file_size,
-            is_first_chunk=True,
             priority_level=10
         )
         
@@ -126,7 +124,6 @@ class TestRangeHeaderManager:
         file_size = 100 * 1024**2  # 100MB
         result = range_manager.calculate_ranges(
             file_size=file_size,
-            is_first_chunk=False,
             priority_level=5
         )
         
@@ -147,7 +144,6 @@ class TestRangeHeaderManager:
         file_size = 100 * 1024**2  # 100MB
         result = range_manager.calculate_ranges(
             file_size=file_size,
-            is_first_chunk=False,
             priority_level=5
         )
         
@@ -163,7 +159,6 @@ class TestRangeHeaderManager:
         file_size = 512 * 1024  # 512KB
         result = range_manager.calculate_ranges(
             file_size=file_size,
-            is_first_chunk=True,
             priority_level=10
         )
         
@@ -179,7 +174,6 @@ class TestRangeHeaderManager:
         # Test 1-byte file
         result = range_manager.calculate_ranges(
             file_size=1,
-            is_first_chunk=False,
             priority_level=5
         )
         assert len(result.ranges) == 1
@@ -191,7 +185,6 @@ class TestRangeHeaderManager:
         file_size = 10 * 1024**2  # Exactly 10MB
         result = range_manager.calculate_ranges(
             file_size=file_size,
-            is_first_chunk=False,
             priority_level=5
         )
         
@@ -249,7 +242,6 @@ class TestRangeHeaderManager:
         
         adjusted = range_manager.adjust_for_priority(
             ranges=initial_ranges,
-            is_first_chunk=True,
             priority_level=10
         )
         
@@ -271,7 +263,6 @@ class TestRangeHeaderManager:
         
         adjusted = range_manager.adjust_for_priority(
             ranges=initial_ranges,
-            is_first_chunk=False,
             priority_level=3
         )
         
@@ -362,7 +353,6 @@ class TestRangeHeaderManager:
         mock_memory_monitor.get_pressure_level.return_value = "normal"
         
         optimal_size = range_manager.get_optimal_range_size(
-            is_first_chunk=False,
             priority_level=5
         )
         
@@ -375,7 +365,6 @@ class TestRangeHeaderManager:
         mock_memory_monitor.get_available_memory.return_value = 2 * 1024**3  # 2GB
         
         optimal_size = range_manager.get_optimal_range_size(
-            is_first_chunk=True,
             priority_level=10
         )
         
@@ -390,7 +379,6 @@ class TestRangeHeaderManager:
         mock_memory_monitor.get_pressure_level.return_value = "critical"
         
         optimal_size = range_manager.get_optimal_range_size(
-            is_first_chunk=False,
             priority_level=5
         )
         

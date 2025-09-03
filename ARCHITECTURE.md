@@ -41,16 +41,38 @@ Result: No double-accounting, memory correctly tracked
 
 ## Current Architecture Status
 
+### ✅ COMPLETED: Unified Concurrency Management
+
+**Consolidated Concurrency Control:**
+- Single source of truth for concurrency limits via BackpressureCoordinator
+- User-configured maximum (3) set in StreamerConfig, passed to BackpressureCoordinator
+- Dynamic range management from 1-3 based on memory pressure
+- ChunkDownloadManager queries BackpressureCoordinator for current limits
+- Eliminates dual-concurrency conflict that caused incomplete parts
+
+**Concurrency Flow:**
+```
+StreamerConfig (run.py)
+    max_concurrent_downloads = 3
+         ↓
+BackpressureCoordinator
+    Range: 1-3 (dynamic based on memory)
+         ↓
+ChunkDownloadManager
+    Semaphore updated dynamically
+```
+
 ### ✅ COMPLETED: Core Streaming Implementation
 
 **1. SHA Verifier Streaming (`sha_verifier.py`):**
-- `stream_chunk_to_part()` receives 128MB chunks with async locking per part
-- Single authoritative completion check prevents double-processing
+- `stream_chunk_to_part()` receives 128MB chunks with minimal lock duration
+- Lock only held during state updates, not during expensive SHA verification
+- Uses `_processing_parts` set to prevent duplicate verification attempts
 - Accumulates 8 chunks per part (1GB total) with atomic state transitions
-- Verifies SHA256 hash of complete part and marks as completed
-- Forwards verified 1GB part to tar worker
-- Clear part lifecycle: accepting → completed → rejecting new chunks
+- Verifies SHA256 hash and forwards to tar worker outside of locks
+- Clear part lifecycle: accepting → processing → completed
 - Memory transferred, not duplicated
+- Fixed: Previous 13+ second lock holds now reduced to microseconds
 
 **2. Main Process Streaming (`chunked_streamer.py`):**
 - Downloads 128MB chunks concurrently (up to 3 workers per part)
@@ -58,11 +80,19 @@ Result: No double-accounting, memory correctly tracked
 - Releases chunk memory immediately after streaming
 - No part assembly in main process
 
-**3. Memory Management:**
+**3. Tar Worker Process (`stream_worker.py`):**
+- Fixed logging nomenclature: "parts" instead of "chunks" with 0-based indexing
+- Enhanced performance monitoring: timing for read, write, and overall extraction
+- Tracks gaps between part arrivals to identify bottlenecks
+- Proper end signal delivery after attribute error fix (tar_worker_process → tar_process)
+- Memory released incrementally as files are extracted to disk
+
+**4. Memory Management:**
 - Chunks released immediately after streaming to SHA verifier
 - No tar completion memory releases (prevents double-accounting)
 - Memory flows through pipeline without duplication
 - Concurrent downloads with sequential processing pipeline
+- Re-enabled bytes_downloaded tracking for accurate statistics
 
 ### ✅ FIXED: Tar Completion Signal Bug
 
@@ -126,6 +156,13 @@ Filesystem (extracted files)
 - ✅ Replaced double-check locking pattern with single authoritative completion check
 - ✅ Implemented clear part lifecycle preventing chunks to completed parts
 - ✅ Added async locks with atomic state transitions for thread-safe part processing
+- ✅ Fixed SHA verifier locking bottleneck (13+ seconds → microseconds)
+- ✅ Fixed tar worker end signal delivery (attribute error: tar_worker_process → tar_process)
+- ✅ Consolidated dual-concurrency systems into single BackpressureCoordinator authority
+- ✅ Fixed incomplete parts issue caused by concurrency reduction below part completion threshold
+- ✅ Fixed progress calculation showing 780% (chunks vs parts confusion)
+- ✅ Re-enabled bytes_downloaded tracking for accurate speed/progress metrics
+- ✅ Fixed tar worker logging nomenclature (chunks → parts, 0-based indexing)
 
 ## Architecture Validation
 

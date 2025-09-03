@@ -300,7 +300,6 @@ class ChunkPrioritySystem:
         # Calculate ranges for first chunk with priority sizing
         range_result = self.range_manager.calculate_ranges(
             file_size=chunk_metadata.size,
-            is_first_chunk=True,
             priority_level=chunk_metadata.priority_level
         )
         

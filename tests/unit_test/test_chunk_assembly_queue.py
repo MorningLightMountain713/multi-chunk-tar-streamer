@@ -290,7 +290,8 @@ class TestChunkAddition:
         result = await assembly_queue.add_chunk(chunk)
         
         assert result is True
-        memory_monitor.track_allocation.assert_called_with(16, "chunk_0")
+        # Memory is now tracked by download manager, not assembly queue
+        memory_monitor.track_allocation.assert_not_called()
         
         stats = assembly_queue.get_stats()
         assert stats.ready_chunks == 1
@@ -310,7 +311,8 @@ class TestChunkAddition:
         result = await assembly_queue.add_chunk(chunk)
         
         assert result is True
-        memory_monitor.track_allocation.assert_called_with(16, "chunk_2")
+        # Memory is now tracked by download manager, not assembly queue
+        memory_monitor.track_allocation.assert_not_called()
         
         stats = assembly_queue.get_stats()
         assert stats.out_of_order_chunks == 1
@@ -361,13 +363,14 @@ class TestChunkAddition:
         assert result2 is False  # Should reject duplicate
     
     @pytest.mark.asyncio
-    async def test_memory_allocation_failure(self, assembly_queue, memory_monitor):
-        """Test handling memory allocation failure."""
-        memory_monitor.track_allocation.return_value = False  # Simulate memory failure
+    async def test_shutdown_constraint_failure(self, assembly_queue, memory_monitor):
+        """Test handling constraint failure when queue is shutdown."""
+        # Shutdown the queue to trigger constraint failure
+        assembly_queue._shutdown_event.set()
         
         chunk = ChunkData(
             chunk_id=0,
-            data=b"large chunk data",
+            data=b"chunk data",
             sha256_hash="hash0",
             size_bytes=1024,
             is_verified=True
@@ -512,7 +515,8 @@ class TestChunkStatusManagement:
         result = await assembly_queue.mark_chunk_completed(0)
         
         assert result is True
-        memory_monitor.release_allocation.assert_called_with(15, "chunk_0")
+        # Memory release is no longer handled by assembly queue
+        memory_monitor.release_allocation.assert_not_called()
         
         stats = assembly_queue.get_stats()
         assert stats.completed_chunks == 1
@@ -661,14 +665,14 @@ class TestMemoryManagement:
             await assembly_queue.add_chunk(chunk)
         
         stats = assembly_queue.get_stats()
-        assert stats.memory_usage_bytes == total_size
+        # Assembly queue no longer allocates memory (done by download manager)
+        assert stats.memory_usage_bytes == 0
         
         # Process and complete chunks
         await assembly_queue.process_ready_chunks()
         
-        # Memory should be released
-        expected_calls = [call(100, "chunk_0"), call(150, "chunk_1"), call(200, "chunk_2")]
-        memory_monitor.release_allocation.assert_has_calls(expected_calls)
+        # Memory release is no longer handled by assembly queue
+        memory_monitor.release_allocation.assert_not_called()
 
 
 # Capacity and Limits Tests  
@@ -732,7 +736,8 @@ class TestShutdownAndCleanup:
         await assembly_queue.shutdown()
         
         # Memory should be released
-        memory_monitor.release_allocation.assert_called_with(13, "chunk_0")
+        # Memory release is no longer handled by assembly queue
+        memory_monitor.release_allocation.assert_not_called()
         
         # Shutdown event should be set
         assert assembly_queue._shutdown_event.is_set()

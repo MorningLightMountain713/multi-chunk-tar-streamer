@@ -46,7 +46,7 @@ def basic_config():
     return StreamerConfig(
         max_memory_usage_mb=1000,  # 1GB for testing
         max_concurrent_downloads=5,
-        chunk_size_mb=32,
+        chunk_size_mib=32,
         first_chunk_pieces=4,
         connect_timeout=5,
         read_timeout=15,
@@ -105,14 +105,14 @@ class TestStreamerConfig:
             memory_warning_threshold=0.75,
             memory_critical_threshold=0.85,
             max_concurrent_downloads=8,
-            chunk_size_mb=128
+            chunk_size_mib=128
         )
         
         assert config.max_memory_usage_mb == 2000
         assert config.memory_warning_threshold == 0.75
         assert config.memory_critical_threshold == 0.85
         assert config.max_concurrent_downloads == 8
-        assert config.chunk_size_mb == 128
+        assert config.chunk_size_mib == 128
     
     def test_invalid_memory_usage(self):
         """Test validation of invalid memory usage."""
@@ -142,8 +142,8 @@ class TestStreamerConfig:
     
     def test_invalid_chunk_size(self):
         """Test validation of chunk size."""
-        with pytest.raises(ValueError, match="chunk_size_mb must be positive"):
-            StreamerConfig(chunk_size_mb=0)
+        with pytest.raises(ValueError, match="chunk_size_mib must be positive"):
+            StreamerConfig(chunk_size_mib=0)
 
 
 # Statistics Tests
@@ -158,6 +158,7 @@ class TestStreamerStats:
             downloaded_chunks=3,
             verified_chunks=2,
             processed_chunks=1,
+            completed_chunks=1,
             failed_chunks=0,
             bytes_downloaded=1024,
             bytes_processed=512,
@@ -181,6 +182,7 @@ class TestStreamerStats:
             downloaded_chunks=0,
             verified_chunks=0,
             processed_chunks=0,
+            completed_chunks=0,
             failed_chunks=0,
             bytes_downloaded=0,
             bytes_processed=0,
@@ -204,6 +206,7 @@ class TestStreamerStats:
             downloaded_chunks=3,
             verified_chunks=3,
             processed_chunks=3,
+            completed_chunks=3,
             failed_chunks=0,
             bytes_downloaded=3072,
             bytes_processed=3072,
@@ -222,6 +225,7 @@ class TestStreamerStats:
             downloaded_chunks=2,
             verified_chunks=2,
             processed_chunks=2,
+            completed_chunks=2,
             failed_chunks=0,
             bytes_downloaded=2048,
             bytes_processed=2048,
@@ -240,6 +244,7 @@ class TestStreamerStats:
             downloaded_chunks=2,
             verified_chunks=1,
             processed_chunks=1,
+            completed_chunks=1,
             failed_chunks=1,
             bytes_downloaded=2048,
             bytes_processed=1024,

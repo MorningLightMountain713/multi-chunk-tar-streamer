@@ -11,7 +11,6 @@ import time
 
 from memory_monitor import MemoryMonitor, MemoryPressureLevel
 from chunk_download_manager import ChunkDownloadManager
-from chunk_priority_system import ChunkPrioritySystem
 from backpressure_coordinator import (
     BackpressureCoordinator,
     BackpressureConfig,
@@ -54,16 +53,11 @@ def download_manager():
 
 
 @pytest.fixture
-def priority_system():
-    """Mock priority system."""
-    system = Mock(spec=ChunkPrioritySystem)
-    system.is_running.return_value = True
-    system.get_priority_status.return_value = {
-        "active_requests": 1,
-        "downloading_sub_pieces": 2,
-        "completion_rate": 0.8
-    }
-    return system
+def streamer_config():
+    """Mock streamer config."""
+    config = Mock()
+    config.max_concurrent_downloads = 5
+    return config
 
 
 @pytest.fixture
@@ -85,13 +79,13 @@ def backpressure_config():
 
 
 @pytest.fixture
-def backpressure_coordinator(memory_monitor, download_manager, priority_system, backpressure_config):
+def backpressure_coordinator(memory_monitor, download_manager, streamer_config, backpressure_config):
     """Backpressure coordinator instance."""
     return BackpressureCoordinator(
         memory_monitor=memory_monitor,
         download_manager=download_manager,
-        priority_system=priority_system,
-        config=backpressure_config
+        config=backpressure_config,
+        streamer_config=streamer_config
     )
 
 
@@ -319,19 +313,20 @@ class TestAdaptiveSettings:
 class TestBackpressureCoordinator:
     """Test backpressure coordinator functionality."""
 
-    def test_initialization(self, memory_monitor, download_manager, priority_system, backpressure_config):
+    def test_initialization(self, memory_monitor, download_manager, streamer_config, backpressure_config):
         """Test coordinator initialization."""
         coordinator = BackpressureCoordinator(
             memory_monitor=memory_monitor,
             download_manager=download_manager,
-            priority_system=priority_system,
-            config=backpressure_config
+            config=backpressure_config,
+            streamer_config=streamer_config
         )
         
         assert coordinator.memory_monitor == memory_monitor
         assert coordinator.download_manager == download_manager
-        assert coordinator.priority_system == priority_system
         assert coordinator.config == backpressure_config
+        # Verify config max_concurrent_downloads was overridden by streamer_config value
+        assert coordinator.config.max_concurrent_downloads == streamer_config.max_concurrent_downloads
         assert not coordinator.is_running()
         assert not coordinator.is_emergency_mode()
 
@@ -381,7 +376,9 @@ class TestBackpressureCoordinator:
         
         signal = await backpressure_coordinator.analyze_system_pressure()
         
-        assert signal.action == BackpressureAction.PAUSE_DOWNLOADS
+        # Critical pressure now reduces concurrency to 0 instead of pausing
+        assert signal.action == BackpressureAction.REDUCE_CONCURRENCY
+        assert signal.recommended_concurrency == 0  # Prevent new downloads
         assert signal.severity >= 0.9
         assert signal.is_urgent()
 
@@ -431,6 +428,8 @@ class TestBackpressureCoordinator:
     @pytest.mark.asyncio
     async def test_apply_backpressure_signal_pause_downloads(self, backpressure_coordinator):
         """Test applying pause downloads backpressure signal."""
+        # PAUSE_DOWNLOADS is no longer used - removed from the implementation
+        # Pausing only happens in emergency mode now
         signal = BackpressureSignal(
             action=BackpressureAction.PAUSE_DOWNLOADS,
             reason="Critical memory usage",
@@ -439,8 +438,8 @@ class TestBackpressureCoordinator:
         
         await backpressure_coordinator.apply_backpressure_signal(signal)
         
-        # Should pause downloads
-        backpressure_coordinator.download_manager.pause.assert_called_once()
+        # Should not pause downloads (action is no longer implemented)
+        backpressure_coordinator.download_manager.pause.assert_not_called()
 
     @pytest.mark.asyncio
     async def test_apply_backpressure_signal_emergency_cleanup(self, backpressure_coordinator):
