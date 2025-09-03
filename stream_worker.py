@@ -130,7 +130,8 @@ def handle_tar_stream(dest_path: Path) -> None:
     def gen() -> Generator[bytes, None, None]:
         nonlocal total_data_available
         counter = 0
-        chunks_received = 0
+        parts_received = 0
+        last_part_time = time.time()
         
         while stop_event is not None and not stop_event.is_set():
             try:
@@ -145,29 +146,40 @@ def handle_tar_stream(dest_path: Path) -> None:
                         "No data for: %s seconds, ending stream",
                         no_data_timeout_s,
                     )
-                    log.info("Tar worker %d - timeout after %ds, received %d chunks total", 
-                           os.getpid(), no_data_timeout_s, chunks_received)
+                    log.info("Tar worker %d - timeout after %ds, received %d parts total", 
+                           os.getpid(), no_data_timeout_s, parts_received)
                     if stop_event is not None:
                         stop_event.set()
             else:
                 # queue.task_done()
 
                 if not chunk:
-                    log.info("Tar worker %d - received empty chunk (end signal), stopping after %d chunks",
-                           os.getpid(), chunks_received)
+                    log.info("Tar worker %d - received empty part (end signal), stopping after %d parts",
+                           os.getpid(), parts_received)
                     break
 
-                chunks_received += 1
+                parts_received += 1
                 chunk_size = len(chunk)
                 total_data_available += chunk_size
-                log.info("Tar worker %d - received chunk #%d, size: %d bytes (total: %d bytes available)",
-                        os.getpid(), chunks_received, chunk_size, total_data_available)
+                
+                # Track timing gaps between parts
+                current_part_time = time.time()
+                time_since_last_part = current_part_time - last_part_time
+                
+                if time_since_last_part > 1.0:  # Log gaps > 1 second
+                    log.info("Tar worker %d - received part %d, size: %d bytes (total: %d bytes received) - GAP: %.3fs since last part",
+                            os.getpid(), parts_received - 1, chunk_size, total_data_available, time_since_last_part)
+                else:
+                    log.info("Tar worker %d - received part %d, size: %d bytes (total: %d bytes received)",
+                            os.getpid(), parts_received - 1, chunk_size, total_data_available)
+                
+                last_part_time = current_part_time
                 
                 # Debug: Check if data is gzip compressed
-                if chunks_received == 1:  # Only check first chunk
+                if parts_received == 1:  # Only check first part
                     first_bytes = chunk[:10] if len(chunk) >= 10 else chunk
                     hex_bytes = ' '.join(f'{b:02x}' for b in first_bytes)
-                    log.info("🔍 First 10 bytes of chunk data: %s", hex_bytes)
+                    log.info("🔍 First 10 bytes of part data: %s", hex_bytes)
                     if len(chunk) >= 2 and chunk[0] == 0x1f and chunk[1] == 0x8b:
                         log.info("✅ Data appears to be GZIP compressed (magic bytes: 1f 8b)")
                         
@@ -203,8 +215,8 @@ def handle_tar_stream(dest_path: Path) -> None:
                 # Free the chunk buffer after streaming all pieces
                 del chunk
                 
-                # Don't end the generator after one chunk - continue to get more chunks
-                # This allows files that span multiple chunks to be processed correctly
+                # Don't end the generator after one part - continue to get more parts
+                # This allows files that span multiple parts to be processed correctly
 
     # SIXTEEN_MB = 16777216  # 2^24 = 16M
     # POSIX_FADV_DONTNEED = os.POSIX_FADV_DONTNEED
@@ -263,15 +275,19 @@ def handle_tar_stream(dest_path: Path) -> None:
             extractfile = tar.extractfile
             makedirs = os.makedirs
             files_extracted = 0
+            last_member_time = time.time()
+            total_bytes_extracted = 0
             
             log.info("🚀 Starting to iterate through tar members...")
             
             for member in tar:
+                member_start_time = time.time()
+                
                 # Log data availability for debugging (but don't block)
                 data_consumed = gen_stream.total_consumed
                 remaining_data = total_data_available - data_consumed
                 if member.size > 10 * 1024 * 1024:  # Only log for files > 10MB
-                    log.info(f"📊 Member {member.name}: size={member.size/1024**2:.1f}MB, consumed={data_consumed/1024**2:.1f}MB, available={total_data_available/1024**2:.1f}MB, remaining={remaining_data/1024**2:.1f}MB")
+                    log.info(f"📊 Member {member.name}: size={member.size/1024**2:.1f}MB, consumed={data_consumed/1024**2:.1f}MB, received={total_data_available/1024**2:.1f}MB, remaining={remaining_data/1024**2:.1f}MB")
                 
                 # Don't block here - let the natural tar streaming and generator handle the flow
                 # If more data is needed, the generator will wait for it naturally
@@ -299,8 +315,15 @@ def handle_tar_stream(dest_path: Path) -> None:
                 
                 # Extract file data
                 try:
+                    read_start_time = time.time()
                     file_data = file_buf.read()
-                    log.debug(f"📖 Read {len(file_data)} bytes for {member.name}")
+                    read_time = time.time() - read_start_time
+                    
+                    if member.size > 1024 * 1024:  # Log timing for files > 1MB
+                        read_rate = len(file_data) / (1024 * 1024) / read_time if read_time > 0 else 0
+                        log.debug(f"📖 Read {len(file_data)} bytes for {member.name} - read_time={read_time:.3f}s, rate={read_rate:.1f}MB/s")
+                    else:
+                        log.debug(f"📖 Read {len(file_data)} bytes for {member.name}")
                     
                     # Verify we got the expected amount
                     if len(file_data) != member.size:
@@ -312,9 +335,27 @@ def handle_tar_stream(dest_path: Path) -> None:
                         
                 # Write file to disk
                 try:
+                    file_start_time = time.time()
                     handle(member.name, file_data)
+                    file_extract_time = time.time() - file_start_time
                     files_extracted += 1
-                    log.info(f"📄 Extracted file: {member.name} ({len(file_data)} bytes)")
+                    total_bytes_extracted += len(file_data)
+                    
+                    # Calculate performance metrics
+                    current_time = time.time()
+                    total_member_time = current_time - member_start_time
+                    time_since_last = current_time - last_member_time
+                    
+                    if member.size > 1024 * 1024:  # Log performance for files > 1MB
+                        extract_rate = len(file_data) / (1024 * 1024) / file_extract_time if file_extract_time > 0 else 0
+                        overall_rate = len(file_data) / (1024 * 1024) / total_member_time if total_member_time > 0 else 0
+                        log.info(f"📄 Extracted file: {member.name} ({len(file_data)} bytes) - "
+                                f"total_time={total_member_time:.3f}s, write_time={file_extract_time:.3f}s, "
+                                f"overall_rate={overall_rate:.1f}MB/s, gap_since_last={time_since_last:.3f}s")
+                    else:
+                        log.info(f"📄 Extracted file: {member.name} ({len(file_data)} bytes)")
+                    
+                    last_member_time = current_time
                     
                     # Explicitly free memory after writing file to disk
                     del file_data
@@ -338,7 +379,14 @@ def handle_tar_stream(dest_path: Path) -> None:
                     # Explicitly release buffer object reference
                     del file_buf
 
-            log.info("Finished processing tar stream, extracted %d files", files_extracted)
+            # Calculate overall extraction performance
+            total_extraction_time = time.time() - (last_member_time - time_since_last if 'time_since_last' in locals() else 0)
+            if total_extraction_time > 0 and total_bytes_extracted > 0:
+                avg_extraction_rate = (total_bytes_extracted / (1024 * 1024)) / total_extraction_time
+                log.info("🏁 Finished processing tar stream: %d files, %.1f MB total, %.1f MB/s avg rate", 
+                        files_extracted, total_bytes_extracted / (1024 * 1024), avg_extraction_rate)
+            else:
+                log.info("🏁 Finished processing tar stream, extracted %d files", files_extracted)
             
             # Send final completion signal for any remaining data
             if response_queue is not None:

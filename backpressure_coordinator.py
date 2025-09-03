@@ -13,6 +13,10 @@ from memory_monitor import MemoryMonitor, MemoryPressureLevel
 from chunk_download_manager import ChunkDownloadManager
 # Priority system removed
 
+# TYPE_CHECKING import to avoid circular import issues
+if False:  # TYPE_CHECKING
+    from chunked_streamer import StreamerConfig
+
 
 logger = logging.getLogger(__name__)
 
@@ -189,7 +193,8 @@ class BackpressureCoordinator:
         self,
         memory_monitor: MemoryMonitor,
         download_manager: ChunkDownloadManager,
-        config: BackpressureConfig
+        config: BackpressureConfig,
+        streamer_config: 'StreamerConfig'
     ):
         """
         Initialize backpressure coordinator.
@@ -198,10 +203,15 @@ class BackpressureCoordinator:
             memory_monitor: Memory monitor for pressure detection
             download_manager: Download manager to control
             config: Backpressure configuration
+            streamer_config: StreamerConfig to get max_concurrent_downloads from
         """
         self.memory_monitor = memory_monitor
         self.download_manager = download_manager
         self.config = config
+        
+        # Override config max_concurrent_downloads with value from StreamerConfig
+        # This ensures BackpressureCoordinator respects user-configured limit
+        self.config.max_concurrent_downloads = streamer_config.max_concurrent_downloads
         
         # State tracking
         self._running = False
@@ -408,11 +418,15 @@ class BackpressureCoordinator:
             if signal.recommended_concurrency is not None:
                 # For urgent signals, apply immediate adjustment
                 if signal.is_urgent():
-                    self._adaptive_settings.current_concurrency = max(
+                    new_concurrency = max(
                         self.config.min_concurrent_downloads,
                         signal.recommended_concurrency
                     )
+                    self._adaptive_settings.current_concurrency = new_concurrency
                     self._stats["concurrency_adjustments"] += 1
+                    
+                    # Apply the new concurrency limit to the download manager
+                    self.download_manager.update_concurrency_limit(new_concurrency)
                 else:
                     await self._adjust_concurrency(signal.recommended_concurrency, signal.reason)
         
@@ -540,6 +554,9 @@ class BackpressureCoordinator:
         self._adaptive_settings.record_adjustment(adjustment, new_concurrency)
         self._stats["concurrency_adjustments"] += 1
         
+        # Apply the new concurrency limit to the download manager
+        self.download_manager.update_concurrency_limit(new_concurrency)
+        
         logger.info(f"Concurrency adjusted: {current} -> {new_concurrency} ({reason})")
     
     def get_backpressure_metrics(self) -> BackpressureMetrics:
@@ -564,6 +581,15 @@ class BackpressureCoordinator:
         self._metrics_history.append(metrics)
         
         return metrics
+    
+    def get_current_concurrency(self) -> int:
+        """
+        Get the current concurrency limit.
+        
+        Returns:
+            Current maximum concurrent downloads allowed
+        """
+        return self._adaptive_settings.current_concurrency
     
     def get_coordination_statistics(self) -> Dict[str, Any]:
         """

@@ -89,6 +89,7 @@ async def download_bootstrap():
             print(f"✅ Success! Downloaded {final_stats.downloaded_chunks} chunks")
             print(f"📊 Progress: {final_stats.progress_percent:.1f}%")
             print(f"⚡ Speed: {final_stats.download_speed_mbps:.1f} Mbps")
+            print(f"⏱️  Total time: {final_stats.elapsed_seconds:.1f}s")
         else:
             print(f"❌ Failed with status: {final_stats.status.name}")
             print(f"💥 Failed chunks: {final_stats.failed_chunks}")

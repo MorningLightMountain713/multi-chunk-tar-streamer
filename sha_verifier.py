@@ -228,6 +228,7 @@ class SHA256Verifier:
         # Streaming part verification state
         self._part_states: Dict[int, Dict] = {}  # part_id -> {hash_obj, chunks, expected_chunks, expected_hash}
         self._completed_parts: Set[int] = set()
+        self._processing_parts: Set[int] = set()  # Parts currently being verified/forwarded
         
         # Async locks for thread-safe part processing
         self._part_locks: Dict[int, asyncio.Lock] = {}
@@ -631,17 +632,53 @@ class SHA256Verifier:
                 
                 logger.debug(f"📝 Received chunk {chunk_seq} for part {part_id} ({len(chunk_data)} bytes) - {part_state['received_chunks']}/{total_chunks}")
                 
-                # If we have all chunks, verify the complete part (still within lock)
+                # Check if we have all chunks and should start processing
+                should_process = False
                 if part_state['received_chunks'] == total_chunks:
-                    logger.info(f"🔍 All chunks received for part {part_id}, starting verification")
+                    # Check if not already completed or being processed
+                    if part_id not in self._completed_parts and part_id not in self._processing_parts:
+                        logger.info(f"🔍 All chunks received for part {part_id}, starting verification")
+                        self._processing_parts.add(part_id)  # Mark as being processed
+                        should_process = True
+                    else:
+                        logger.debug(f"Part {part_id} already completed or being processed, skipping")
+                        return True
+                
+                # Release lock before expensive operations
+            
+            # Expensive verification happens outside the lock
+            if should_process:
+                try:
                     success = await self._verify_and_forward_complete_part(part_id)
-                    # Mark as completed first, then clean up lock
-                    self._completed_parts.add(part_id)
+                    
+                    # Clean up: remove from processing, add to completed if successful
+                    if success:
+                        self._completed_parts.add(part_id)
+                        logger.info(f"✅ Part {part_id} successfully verified and forwarded")
+                    else:
+                        logger.error(f"❌ Part {part_id} verification failed")
+                    
+                    self._processing_parts.discard(part_id)  # Always remove from processing
+                    
+                    # Clean up lock and state
                     if part_id in self._part_locks:
                         del self._part_locks[part_id]
+                    if part_id in self._part_states:
+                        del self._part_states[part_id]
+                        
                     return success
-                
-                return True
+                    
+                except Exception as e:
+                    logger.error(f"Exception during part {part_id} verification: {e}")
+                    self._processing_parts.discard(part_id)
+                    # Clean up lock and state
+                    if part_id in self._part_locks:
+                        del self._part_locks[part_id] 
+                    if part_id in self._part_states:
+                        del self._part_states[part_id]
+                    return False
+            
+            return True
             
         except Exception as e:
             logger.error(f"Error streaming chunk {chunk_seq} to part {part_id}: {e}")
@@ -650,6 +687,7 @@ class SHA256Verifier:
                 if part_id in self._part_states:
                     del self._part_states[part_id]
                 self._completed_parts.add(part_id)  # Mark as failed/completed
+                self._processing_parts.discard(part_id)  # Remove from processing
             if part_id in self._part_locks:
                 del self._part_locks[part_id]
             return False
@@ -713,13 +751,8 @@ class SHA256Verifier:
                     logger.error(f"No tar worker queue available for part {part_id}")
                     return False
                 
-                # Clear state contents before deletion (completion marking handled by caller)
-                if 'chunks' in self._part_states[part_id]:
-                    self._part_states[part_id]['chunks'].clear()
-                self._part_states[part_id].clear()
-                del self._part_states[part_id]
-                
-                logger.info(f"🎉 Part {part_id} completely processed and cleaned up")
+                # State cleanup is now handled by caller
+                logger.info(f"🎉 Part {part_id} completely processed and verified")
                 
                 # Notify main process that this part is completed
                 if self._part_completion_callback:

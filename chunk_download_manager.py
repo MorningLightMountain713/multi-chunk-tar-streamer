@@ -355,6 +355,35 @@ class ChunkDownloadManager:
         
         logger.info("Chunk download manager stopped")
     
+    def update_concurrency_limit(self, new_limit: int) -> None:
+        """
+        Update the concurrent download limit dynamically.
+        
+        Args:
+            new_limit: New maximum concurrent downloads
+        """
+        if new_limit <= 0:
+            logger.error(f"Invalid concurrency limit: {new_limit}")
+            return
+            
+        if not self._running or self._semaphore is None:
+            logger.warning("Cannot update concurrency limit - download manager not running")
+            return
+        
+        current_limit = self._semaphore._value + len(self._semaphore._waiters)  # Current + waiting
+        if current_limit == new_limit:
+            return  # No change needed
+            
+        logger.info(f"Updating concurrency limit: {current_limit} -> {new_limit}")
+        
+        # Create new semaphore with updated limit
+        # Note: This approach preserves existing waiters but updates capacity
+        old_semaphore = self._semaphore
+        self._semaphore = asyncio.Semaphore(new_limit)
+        
+        # If we're reducing capacity and have more active downloads than the new limit,
+        # the semaphore will naturally throttle new requests until capacity is available
+    
     def pause(self) -> None:
         """Pause downloads."""
         self._paused = True

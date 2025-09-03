@@ -49,8 +49,24 @@ async def download_bootstrap():
             print(
                 f"✅ Success! Downloaded {final_stats.downloaded_chunks} chunks"
             )
-            print(f"📊 Progress: {final_stats.progress_percent:.1f}%")
+            
+            # Calculate correct progress (should be 100% when completed)
+            if final_stats.total_chunks > 0:
+                progress = (final_stats.downloaded_chunks / final_stats.total_chunks) * 100.0
+            else:
+                progress = 100.0 if final_stats.downloaded_chunks > 0 else 0.0
+            
+            print(f"📊 Progress: {progress:.1f}%")
             print(f"⚡ Speed: {final_stats.download_speed_mbps:.1f} Mbps")
+            print(f"⏱️  Total time: {final_stats.elapsed_seconds:.1f}s")
+            
+            # Add data transfer summary
+            if final_stats.bytes_downloaded > 0:
+                mb_downloaded = final_stats.bytes_downloaded / (1024 * 1024)
+                print(f"💾 Total data: {mb_downloaded:.1f} MB")
+            elif final_stats.total_bytes > 0:
+                mb_total = final_stats.total_bytes / (1024 * 1024)
+                print(f"💾 Total data: {mb_total:.1f} MB")
         else:
             print(f"❌ Failed with status: {final_stats.status.name}")
             print(f"💥 Failed chunks: {final_stats.failed_chunks}")

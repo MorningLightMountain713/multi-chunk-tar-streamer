@@ -274,10 +274,11 @@ class ChunkedStreamer:
                 check_interval_seconds=1.0,
                 memory_warning_threshold=self.config.memory_warning_threshold,
                 memory_critical_threshold=self.config.memory_critical_threshold,
-                max_concurrent_downloads=max(2, self.config.max_concurrent_downloads)  # Ensure > min_concurrent_downloads (1)
+                max_concurrent_downloads=10,  # Will be overridden by StreamerConfig value
+                min_concurrent_downloads=1   # Keep as minimum floor
             )
             self.backpressure_coordinator = BackpressureCoordinator(
-                self.memory_monitor, self.download_manager, backpressure_config
+                self.memory_monitor, self.download_manager, backpressure_config, self.config
             )
             
             # 9. Chunk Assembly Queue - Sequential processing
@@ -1027,12 +1028,11 @@ class ChunkedStreamer:
                 )
                 
                 if success:
-                    # Release chunk data immediately after streaming
+                    # Track bytes downloaded and release chunk data immediately after streaming
                     chunk_size = len(result.data)
+                    self._total_bytes_downloaded += chunk_size
                     result.data = None
                     logger.debug(f"🗑️ Released {chunk_size/1024**2:.1f}MB chunk data from main process")
-                    
-                    # Note: _total_bytes_downloaded removed - may have been causing issues
                     
                     # Progress callback
                     if self._progress_callback:
@@ -1286,7 +1286,7 @@ class ChunkedStreamer:
                             logger.info("Sent end signal to tar worker - waiting for extraction to complete")
                         
                         # Now wait for tar extraction complete signal
-                        while self.tar_worker_process and self.tar_worker_process.is_alive():
+                        while self.tar_process and self.tar_process.is_alive():
                             if self.tar_response_queue:
                                 try:
                                     msg = self.tar_response_queue.get_nowait()
@@ -1452,8 +1452,13 @@ class ChunkedStreamer:
             if self._start_time:
                 elapsed_seconds = time.time() - self._start_time
                 if elapsed_seconds > 0:
+                    # Convert bytes to Mbps (megabits per second)
                     download_speed_mbps = (bytes_downloaded * 8) / (elapsed_seconds * 1000000)
                     processing_speed_mbps = (bytes_processed * 8) / (elapsed_seconds * 1000000)
+                    
+                    # Ensure reasonable values
+                    download_speed_mbps = max(0.0, download_speed_mbps)
+                    processing_speed_mbps = max(0.0, processing_speed_mbps)
                     
                     # Estimate remaining time
                     if downloaded_chunks > 0 and total_chunks > downloaded_chunks:

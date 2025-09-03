@@ -1,5 +1,0 @@
-2025-09-03 13:24:26.136 [INFO    ] PID:2592104 chunk_assembly_queue - __init__:132 - ChunkAssemblyQueue initialized with config: AssemblyQueueConfig(max_buffer_size=6, memory_warning_threshold=0.8, memory_critical_threshold=0.9, processing_timeout_seconds=60, max_out_of_order_chunks=5)
-2025-09-03 13:24:26.352 [INFO    ] PID:2592104 chunk_assembly_queue - initialize:137 - Initializing ChunkAssemblyQueue with 35 total chunks
-2025-09-03 13:24:26.352 [INFO    ] PID:2592104 chunk_assembly_queue - initialize:153 - ChunkAssemblyQueue initialized successfully
-2025-09-03 13:36:39.258 [INFO    ] PID:2592104 chunk_assembly_queue - shutdown:511 - Starting ChunkAssemblyQueue shutdown
-2025-09-03 13:36:39.259 [INFO    ] PID:2592104 chunk_assembly_queue - shutdown:535 - ChunkAssemblyQueue shutdown completed
