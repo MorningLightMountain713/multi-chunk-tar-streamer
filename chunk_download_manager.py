@@ -370,7 +370,7 @@ class ChunkDownloadManager:
             logger.warning("Cannot update concurrency limit - download manager not running")
             return
         
-        current_limit = self._semaphore._value + len(self._semaphore._waiters)  # Current + waiting
+        current_limit = self._semaphore._value + len(self._semaphore._waiters or [])  # Current + waiting
         if current_limit == new_limit:
             return  # No change needed
             

@@ -184,9 +184,7 @@ async def test_chunk_download_manager_sequential_ordering():
     config = StreamerConfig(
         max_memory_usage_mb=100,  # Small memory for testing
         max_concurrent_downloads=2,
-        chunk_size_mb=1,
-        first_chunk_pieces=2,
-        first_piece_size_kb=512,
+        chunk_size_mib=1,
     )
     
     # Track chunk processing order

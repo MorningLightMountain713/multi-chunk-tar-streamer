@@ -15,7 +15,7 @@ from metadata_parser import MetadataParser
 from range_header_manager import RangeHeaderManager
 from sha_verifier import SHA256Verifier
 from retry_manager import RetryManager, BackoffStrategy
-from chunk_priority_system import ChunkPrioritySystem, PrioritySystemConfig
+# Priority system removed from architecture
 from chunk_download_manager import ChunkDownloadManager, DownloadManagerConfig
 from backpressure_coordinator import BackpressureCoordinator, BackpressureConfig
 from chunk_assembly_queue import ChunkAssemblyQueue, AssemblyQueueConfig
@@ -53,28 +53,25 @@ class TestMemoryManagementIntegration:
         sha_verifier = SHA256Verifier(memory_monitor, process_count=2)
         retry_manager = RetryManager(backoff_strategy=BackoffStrategy.EXPONENTIAL, max_retries=3)
         
-        priority_system = ChunkPrioritySystem(
-            config=PrioritySystemConfig(),
-            memory_monitor=memory_monitor,
-            range_manager=range_manager
-        )
-        
         download_manager = ChunkDownloadManager(
             config=DownloadManagerConfig(max_concurrent_downloads=3),
             memory_monitor=memory_monitor,
             retry_manager=retry_manager,
-            priority_system=priority_system
+            priority_system=None  # Priority system removed
         )
+        
+        # Create StreamerConfig for BackpressureCoordinator
+        from chunked_streamer import StreamerConfig
+        streamer_config = StreamerConfig(max_concurrent_downloads=3)
         
         backpressure_coordinator = BackpressureCoordinator(
             config=BackpressureConfig(
                 memory_warning_threshold=0.8,
-                memory_critical_threshold=0.9,
-                memory_emergency_threshold=0.95
+                memory_critical_threshold=0.9
             ),
             memory_monitor=memory_monitor,
             download_manager=download_manager,
-            priority_system=priority_system
+            streamer_config=streamer_config
         )
         
         assembly_queue = ChunkAssemblyQueue(
@@ -173,29 +170,26 @@ class TestMemoryManagementIntegration:
         retry_manager = RetryManager(backoff_strategy=BackoffStrategy.EXPONENTIAL, max_retries=3)
         range_manager = RangeHeaderManager(memory_monitor=memory_monitor)
         
-        priority_system = ChunkPrioritySystem(
-            config=PrioritySystemConfig(),
-            memory_monitor=memory_monitor,
-            range_manager=range_manager
-        )
-        
         download_manager = ChunkDownloadManager(
             config=DownloadManagerConfig(max_concurrent_downloads=5),
             memory_monitor=memory_monitor,
             retry_manager=retry_manager,
-            priority_system=priority_system
+            priority_system=None  # Priority system removed
         )
+        
+        # Create StreamerConfig for BackpressureCoordinator
+        from chunked_streamer import StreamerConfig
+        streamer_config = StreamerConfig(max_concurrent_downloads=5)
         
         backpressure_coordinator = BackpressureCoordinator(
             config=BackpressureConfig(
                 memory_warning_threshold=0.7,
                 memory_critical_threshold=0.85,
-                memory_emergency_threshold=0.95,
                 enable_emergency_actions=True
             ),
             memory_monitor=memory_monitor,
             download_manager=download_manager,
-            priority_system=priority_system
+            streamer_config=streamer_config
         )
         
         assembly_queue = ChunkAssemblyQueue(
@@ -365,28 +359,25 @@ class TestMemoryManagementIntegration:
         )
         
         # Setup components for emergency scenario
-        priority_system = ChunkPrioritySystem(
-            config=PrioritySystemConfig(),
-            memory_monitor=memory_monitor,
-            range_manager=RangeHeaderManager(memory_monitor=memory_monitor)
-        )
-        
         download_manager = ChunkDownloadManager(
             config=DownloadManagerConfig(max_concurrent_downloads=10),
             memory_monitor=memory_monitor,
             retry_manager=RetryManager(backoff_strategy=BackoffStrategy.EXPONENTIAL, max_retries=3),
-            priority_system=priority_system
+            priority_system=None  # Priority system removed
         )
+        
+        # Create StreamerConfig for BackpressureCoordinator
+        from chunked_streamer import StreamerConfig
+        streamer_config = StreamerConfig(max_concurrent_downloads=10)
         
         backpressure_coordinator = BackpressureCoordinator(
             config=BackpressureConfig(
-                memory_emergency_threshold=0.95,
                 enable_emergency_actions=True,
                 emergency_cleanup_delay_seconds=1.0  # Fast recovery for testing
             ),
             memory_monitor=memory_monitor,
             download_manager=download_manager,
-            priority_system=priority_system
+            streamer_config=streamer_config
         )
         
         assembly_queue = ChunkAssemblyQueue(

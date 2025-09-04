@@ -84,7 +84,8 @@ def _verification_worker(request: VerificationRequest) -> VerificationResult:
         worker_logger.addHandler(handler)
         worker_logger.setLevel(logging.INFO)
     
-    worker_logger.info(f"🔐 Worker processing SHA256 verification for {request.chunk_id} ({len(request.chunk_data)} bytes)")
+    data_size = len(request.chunk_data) if request.chunk_data is not None else 0
+    worker_logger.info(f"🔐 Worker processing SHA256 verification for {request.chunk_id} ({data_size} bytes)")
     start_time = time.time()
     
     try:

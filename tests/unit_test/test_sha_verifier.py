@@ -265,17 +265,16 @@ class TestSHA256Verifier:
             )
             
             assert result.status == VerificationStatus.SUCCESS
-            # Should have tracked memory allocation
-            mock_memory_monitor.track_allocation.assert_called()
+            # Memory tracking is no longer done by SHA verifier
+            mock_memory_monitor.track_allocation.assert_not_called()
 
     @pytest.mark.unit
-    async def test_verify_chunk_memory_allocation_failure(self, verifier, mock_memory_monitor):
-        """Test chunk verification when memory allocation fails."""
+    async def test_verify_chunk_without_memory_tracking(self, verifier, mock_memory_monitor):
+        """Test chunk verification when memory tracking is not used."""
         chunk_data = b"test data"
         expected_hash = hashlib.sha256(chunk_data).hexdigest()
         
-        # Mock memory allocation failure
-        mock_memory_monitor.track_allocation.return_value = False
+        # Memory allocation is no longer handled by SHA verifier
         
         async with verifier:
             result = await verifier.verify_chunk_async(
@@ -284,8 +283,8 @@ class TestSHA256Verifier:
                 chunk_id="test_chunk"
             )
             
-            assert result.status == VerificationStatus.MEMORY_ERROR
-            assert result.is_success() is False
+            assert result.status == VerificationStatus.SUCCESS
+            assert result.is_success() is True
 
     @pytest.mark.unit
     async def test_verify_chunk_timeout(self, verifier):
@@ -472,9 +471,9 @@ class TestSHA256Verifier:
                 chunk_id="tracked_chunk"
             )
             
-            # Should have called memory tracking methods
-            mock_memory_monitor.track_allocation.assert_called()
-            mock_memory_monitor.release_allocation.assert_called()
+            # Memory tracking is no longer done by SHA verifier
+            mock_memory_monitor.track_allocation.assert_not_called()
+            mock_memory_monitor.release_allocation.assert_not_called()
 
     @pytest.mark.unit
     async def test_cleanup_on_error(self, verifier):
